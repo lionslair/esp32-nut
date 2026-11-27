@@ -34,4 +34,4 @@ CONFIG_ESP_TIMER_TASK_STACK_SIZE=4096
 # Buffer dei trasferimenti di controllo dello stack USB host, 256 come nella v1.8.0.
 # hid_host.c alloca i propri trasferimenti della dimensione necessaria; questo valore
 # dimensiona i buffer di enumerazione. Risparmio misurato: 3 KB.
-CONFIG_USB_HOST_CONTROL_TRANSFER_MAX_SIZE=4096
+CONFIG_USB_HOST_CONTROL_TRANSFER_MAX_SIZE=1024
